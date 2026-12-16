@@ -37,7 +37,7 @@
     "plugin-error": "^2.0.1"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/git": "^11.0.0",
     "semantic-release": "^25.0.7",
     "vinyl": "^3.0.1",
